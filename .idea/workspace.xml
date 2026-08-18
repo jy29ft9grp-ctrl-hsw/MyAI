@@ -1,15 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="" />
+    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="test1">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/middleware/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/middleware/error_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/middleware/rate_limiter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/routes/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/routes/chat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/routes/upload.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/websocket/connection_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/logging_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/model_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/model_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/session_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/audio_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/base_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/file_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/rag_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/test_modul.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/vision_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/01_model_evaluation.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/02_prompt_engineering.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/03_performance_testing.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/processors/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/processors/input_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/processors/multimdal_fusion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/processors/output_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/backup_db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/deploy.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/health_check.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/chat_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/file_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/notification_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stroage/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stroage/cache_maager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stroage/conversation_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stroage/vector_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/decorators.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/metrics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/validators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sample.ipynb" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "jy29ft9grp-ctrl-hsw"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jy29ft9grp-ctrl-hsw/MyAI.git",
+    "accountId": "4c6693d8-12f4-4f22-8911-d15efdb249b6"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 3,
   "fromUser": false
@@ -23,11 +98,23 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/MyAI_SW/utils"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\MyAI_SW\utils" />
+      <recent name="D:\MyAI_SW\services" />
+      <recent name="D:\MyAI_SW\api" />
+      <recent name="D:\MyAI_SW\stroage" />
+      <recent name="D:\MyAI_SW\processors" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -43,9 +130,22 @@
       <option name="presentableId" value="Default" />
       <updated>1787017268209</updated>
     </task>
+    <task id="LOCAL-00001" summary="test1">
+      <option name="closed" value="true" />
+      <created>1787017369289</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787017369289</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="test1" />
+    <option name="LAST_COMMIT_MESSAGE" value="test1" />
   </component>
 </project>
