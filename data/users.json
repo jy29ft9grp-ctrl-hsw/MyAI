@@ -1,0 +1,20 @@
+{
+  "ai_deepseek": {
+    "email": "ai_deepseek",
+    "password": "$2b$12$rBLq8WhcWArZzJqCOJUqxetTugbQkADA7OkuycY96tkSwFdf4cFBi",
+    "display_name": "AI_deepseek",
+    "is_ai": true
+  },
+  "450689994@qq.com": {
+    "email": "450689994@qq.com",
+    "password": "$2b$12$7rUjOAEhxGopTYccwVJfBewquFyEpNxdrrwT47YUY1JOiTF8ry7jm",
+    "display_name": "450689994",
+    "is_ai": false
+  },
+  "2837353146@qq.com": {
+    "email": "2837353146@qq.com",
+    "password": "$2b$12$8fZIfkeHzvbH5pNuSM.oO.tW67PRV3te3SiitEWILZ1Plsf59LH/S",
+    "display_name": "2837353146",
+    "is_ai": false
+  }
+}

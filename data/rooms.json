@@ -1,0 +1,129 @@
+{
+  "3f301499-b62d-414c-a15c-777ef733b4d3": {
+    "id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+    "type": "private",
+    "name": "2837353146 和 450689994 的对话",
+    "members": [
+      "2837353146@qq.com",
+      "450689994@qq.com"
+    ],
+    "has_ai_bot": false,
+    "created_at": 1787044051.1604772,
+    "messages": [
+      {
+        "id": "a621d9c4-aea4-4af6-ba28-7a8c0bb6b7dc",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "2837353146@qq.com",
+        "sender_name": "2837353146@qq.com",
+        "content": "nihao",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787044054.49329
+      },
+      {
+        "id": "a0d6362e-753d-45cb-81e0-3f59378e7a42",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "450689994@qq.com",
+        "sender_name": "450689994@qq.com",
+        "content": "你好",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787044066.1147351
+      },
+      {
+        "id": "355c1b06-69d8-4ed3-817b-79a92806cae7",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "2837353146@qq.com",
+        "sender_name": "2837353146@qq.com",
+        "content": "halo",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787045497.2885618
+      },
+      {
+        "id": "e8db45c7-d933-4065-88a0-04312166d8dc",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "450689994@qq.com",
+        "sender_name": "450689994@qq.com",
+        "content": "嗯嗯",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787045523.2325568
+      },
+      {
+        "id": "67134929-19a6-4bac-8dd2-d086c9caacf0",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "2837353146@qq.com",
+        "sender_name": "2837353146@qq.com",
+        "content": "halooo",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787045880.7651007
+      },
+      {
+        "id": "7d336cce-2c00-4399-b343-e3c2c86d62ce",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "450689994@qq.com",
+        "sender_name": "450689994@qq.com",
+        "content": "halo",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787045888.5399756
+      },
+      {
+        "id": "a08e9e59-3b6f-4d69-88ee-30e04904e24a",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "450689994@qq.com",
+        "sender_name": "450689994@qq.com",
+        "content": "什么",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787045950.901473
+      },
+      {
+        "id": "ef526379-781b-4c14-9ce4-a7770a2ec80a",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "450689994@qq.com",
+        "sender_name": "450689994@qq.com",
+        "content": "？？？",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787046032.3257525
+      },
+      {
+        "id": "5a56c462-764a-4140-9237-430ba8c30549",
+        "room_id": "3f301499-b62d-414c-a15c-777ef733b4d3",
+        "sender": "2837353146@qq.com",
+        "sender_name": "2837353146@qq.com",
+        "content": "你说什么",
+        "mentioned": [],
+        "is_ai_response": false,
+        "timestamp": 1787046040.9958541
+      }
+    ]
+  },
+  "63f9c7d7-313b-4855-b084-6ce721591afd": {
+    "id": "63f9c7d7-313b-4855-b084-6ce721591afd",
+    "type": "private",
+    "name": "450689994 和 ai_deepseek 的对话",
+    "members": [
+      "450689994@qq.com",
+      "ai_deepseek"
+    ],
+    "has_ai_bot": false,
+    "created_at": 1787045587.2530866,
+    "messages": []
+  },
+  "3c3f44fe-7863-487f-8254-8d8de1da8e05": {
+    "id": "3c3f44fe-7863-487f-8254-8d8de1da8e05",
+    "type": "private",
+    "name": "2837353146 和 ai_deepseek 的对话",
+    "members": [
+      "2837353146@qq.com",
+      "ai_deepseek"
+    ],
+    "has_ai_bot": false,
+    "created_at": 1787045716.2519636,
+    "messages": []
+  }
+}

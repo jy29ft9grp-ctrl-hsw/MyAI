@@ -1,0 +1,17 @@
+2026-08-18 15:49:10 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 15:49:10 - core.session_manager - INFO - 创建会话: a42026ce-b0b2-4ce2-8fce-f35d554679f4 for user test_user
+2026-08-18 15:49:15 - core.engine - INFO - 处理完成 - Session: a42026ce-b0b2-4ce2-8fce-f35d554679f4, Tokens: {'completion_tokens': 160, 'prompt_tokens': 91, 'total_tokens': 251, 'completion_tokens_details': CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=137, rejected_prediction_tokens=None, text_tokens=None), 'prompt_tokens_details': PromptTokensDetails(audio_tokens=None, cache_write_tokens=None, cached_tokens=0, image_tokens=None, text_tokens=None)}, Modalities: ['text']
+2026-08-18 15:49:19 - core.engine - INFO - 处理完成 - Session: a42026ce-b0b2-4ce2-8fce-f35d554679f4, Tokens: {'completion_tokens': 260, 'prompt_tokens': 124, 'total_tokens': 384, 'completion_tokens_details': CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=186, rejected_prediction_tokens=None, text_tokens=None), 'prompt_tokens_details': PromptTokensDetails(audio_tokens=None, cache_write_tokens=None, cached_tokens=0, image_tokens=None, text_tokens=None)}, Modalities: ['text']
+2026-08-18 15:49:19 - core.engine - INFO - 引擎已关闭
+2026-08-18 17:10:34 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:10:34 - services.chat_service - INFO - MultiModalEngine 单例已初始化
+2026-08-18 17:31:02 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:31:02 - services.chat_service - INFO - MultiModalEngine 单例已初始化
+2026-08-18 17:34:54 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:34:54 - services.chat_service - INFO - MultiModalEngine 单例已初始化
+2026-08-18 17:36:47 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:36:47 - services.chat_service - INFO - MultiModalEngine 单例已初始化
+2026-08-18 17:39:53 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:39:53 - services.chat_service - INFO - MultiModalEngine 单例已初始化
+2026-08-18 17:45:09 - core.engine - INFO - 多模态引擎启动完成
+2026-08-18 17:45:09 - services.chat_service - INFO - MultiModalEngine 单例已初始化
