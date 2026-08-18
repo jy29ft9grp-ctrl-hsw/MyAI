@@ -1,61 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="test1">
-      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/middleware/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/middleware/error_handler.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/middleware/rate_limiter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/routes/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/routes/chat.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/routes/upload.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/websocket/connection_manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/logging_config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/model_config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/engine.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/model_factory.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/session_manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/audio_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/base_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/file_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/rag_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/test_modul.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modules/vision_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebooks/01_model_evaluation.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebooks/02_prompt_engineering.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebooks/03_performance_testing.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/processors/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/processors/input_processor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/processors/multimdal_fusion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/processors/output_processor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/backup_db.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/deploy.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/health_check.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/chat_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/file_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/notification_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stroage/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stroage/cache_maager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stroage/conversation_store.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stroage/vector_store.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/decorators.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/metrics.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/validators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sample.ipynb" beforeDir="false" />
+    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="第一次，文件提交">
+      <change afterPath="$PROJECT_DIR$/modules/text_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/cache_manager.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/middleware/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/middleware/auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/middleware/rate_limiter.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/middleware/rate_limiter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/routes/chat.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/routes/chat.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/engine.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/model_factory.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/model_factory.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/session_manager.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/session_manager.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/audio_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/audio_module.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/base_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/base_module.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/file_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/file_module.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/test_modul.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/vision_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/vision_module.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/processors/input_processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processors/input_processor.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/processors/output_processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processors/output_processor.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/chat_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/services/chat_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stroage/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stroage/cache_maager.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/stroage/conversation_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/conversation_store.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stroage/vector_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/vector_store.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/decorators.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/decorators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/validators.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/validators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -103,7 +78,8 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/MyAI_SW/utils"
+    "last_opened_file_path": "D:/MyAI_SW/utils",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -138,7 +114,23 @@
       <option name="project" value="LOCAL" />
       <updated>1787017369289</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="第一次，文件提交">
+      <option name="closed" value="true" />
+      <created>1787018989958</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1787018989959</updated>
+    </task>
+    <task id="LOCAL-00003" summary="第一次，文件提交">
+      <option name="closed" value="true" />
+      <created>1787019000629</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1787019000629</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -146,6 +138,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test1" />
-    <option name="LAST_COMMIT_MESSAGE" value="test1" />
+    <MESSAGE value="第一次，文件提交" />
+    <option name="LAST_COMMIT_MESSAGE" value="第一次，文件提交" />
   </component>
 </project>
