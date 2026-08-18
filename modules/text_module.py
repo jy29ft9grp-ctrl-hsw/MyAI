@@ -59,7 +59,7 @@ class TextModule(BaseModule):
                 temperature=options.get("temperature", 0.7) if options else 0.7
             )
 
-            if not response["success"]:
+            if not response.get("success"):
                 return {
                     "text": f"模型调用失败: {response.get('error', '未知错误')}",
                     "error": response.get("error"),

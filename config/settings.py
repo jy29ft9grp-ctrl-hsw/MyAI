@@ -1,6 +1,7 @@
-from pydantic_settings import BaseSettings
-from typing import Optional, List, Dict
+from typing import Optional, List
 from enum import Enum
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class ModelProvider(str, Enum):
@@ -15,17 +16,20 @@ class Settings(BaseSettings):
     APP_NAME: str = "MultiModalAI Pro"
     APP_VERSION: str = "2.0.0"
     DEBUG: bool = False
-    ENVIRONMENT: str = "production"  # development/staging/production
+    ENVIRONMENT: str = "development"  # development/staging/production
+
+    # OpenAI / 兼容代理（如 DeepSeek）
+    OPENAI_API_KEY: Optional[str] = None
+    OPENAI_BASE_URL: Optional[str] = None
 
     # 模型配置
     MODEL_PROVIDER: ModelProvider = ModelProvider.OPENAI
-    DEFAULT_MODEL: str = "gpt-4o-2024-11-20"
-    VISION_MODEL: str = "gpt-4o-2024-11-20"
+    DEFAULT_MODEL: str = "deepseek-v4-pro"
+    VISION_MODEL: str = "deepseek-v4-pro"
     EMBEDDING_MODEL: str = "text-embedding-3-large"
     AUDIO_MODEL: str = "whisper-1"
 
     # API密钥（支持多个提供商）
-    OPENAI_API_KEY: Optional[str] = None
     AZURE_OPENAI_KEY: Optional[str] = None
     AZURE_OPENAI_ENDPOINT: Optional[str] = None
     ANTHROPIC_API_KEY: Optional[str] = None
@@ -57,7 +61,7 @@ class Settings(BaseSettings):
     UPLOAD_DIR: str = "./uploads"
 
     # 安全配置
-    JWT_SECRET_KEY: str
+    JWT_SECRET_KEY: str = "change-me-in-production"
     JWT_ALGORITHM: str = "HS256"
     JWT_EXPIRATION: int = 86400  # 24小时
 
@@ -65,10 +69,12 @@ class Settings(BaseSettings):
     LOG_LEVEL: str = "INFO"
     LOG_FILE: str = "./logs/app.log"
 
-    class Config:
-        env_file = ".env"
-        env_file_encoding = "utf-8"
-        case_sensitive = True
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        case_sensitive=True,
+        extra="ignore",
+    )
 
 
 settings = Settings()

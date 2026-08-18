@@ -1,8 +1,8 @@
 from typing import Dict, Any, Optional
 import base64
+import asyncio
 from PIL import Image
 import io
-import aiofiles
 
 from core.model_factory import ModelFactory, ModelType
 from modules.base_module import BaseModule
@@ -74,7 +74,7 @@ class VisionModule(BaseModule):
                 temperature=options.get("temperature", 0.7) if options else 0.7
             )
 
-            if not response["success"]:
+            if not response.get("success"):
                 return {
                     "text": f"视觉处理失败: {response.get('error', '未知错误')}",
                     "error": response.get("error"),
@@ -113,6 +113,7 @@ class VisionModule(BaseModule):
             return input_data["image_base64"]
 
         if "image_path" in input_data:
+            import aiofiles
             async with aiofiles.open(input_data["image_path"], "rb") as f:
                 image_bytes = await f.read()
                 return base64.b64encode(image_bytes).decode()
@@ -159,11 +160,16 @@ class VisionModule(BaseModule):
         except:
             return {"width": 0, "height": 0}
 
-    async def batch_process(self, images: list, **kwargs) -> list:
+    async def batch_process(
+        self,
+        images: list,
+        context: Any,
+        options: Optional[Dict] = None
+    ) -> list:
         """批量处理图片"""
         tasks = []
         for image_data in images:
-            task = self.process(image_data, **kwargs)
+            task = self.process(image_data, context=context, options=options)
             tasks.append(task)
 
         results = await asyncio.gather(*tasks, return_exceptions=True)

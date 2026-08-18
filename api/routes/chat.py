@@ -3,6 +3,8 @@ from fastapi.responses import StreamingResponse, JSONResponse
 from typing import Optional, List
 import json
 import asyncio
+import base64
+from datetime import datetime
 
 from api.middleware.auth import get_current_user
 from api.middleware.rate_limiter import rate_limit
@@ -115,4 +117,5 @@ async def delete_session(
 ):
     """删除会话"""
     chat_service = ChatService()
-    await chat_service.end
+    await chat_service.end_session(user.id, session_id)
+    return JSONResponse(content={"message": "会话已删除", "session_id": session_id})

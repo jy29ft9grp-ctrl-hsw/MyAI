@@ -1,12 +1,9 @@
 # 主引擎，协调各个模块
-from typing import Dict, Any, Optional, List, Union
+from typing import Dict, Any, Optional, List
 import asyncio
 from concurrent.futures import ThreadPoolExecutor
-import base64
-from pathlib import Path
-import aiofiles
-from PIL import Image
-import io
+import hashlib
+import json
 
 from config.settings import settings
 from core.session_manager import SessionManager
@@ -161,9 +158,26 @@ class MultiModalEngine:
             context: Any
     ) -> Dict[str, Any]:
         """多模态响应融合"""
-        # 简单融合策略 - 可以扩展为更复杂的融合逻辑
+        if not results:
+            return {
+                "response": "",
+                "images": [],
+                "metadata": {},
+                "modality_used": [],
+                "token_usage": {},
+            }
+
+        # 单模态：统一输出 "response" 键（模块返回的是 "text" 键）
         if len(results) == 1:
-            return next(iter(results.values()))
+            result = next(iter(results.values()))
+            images = [result["image"]] if result.get("image") else []
+            return {
+                "response": result.get("text", ""),
+                "images": images,
+                "metadata": result.get("metadata", {}),
+                "modality_used": list(results.keys()),
+                "token_usage": result.get("token_usage", {}),
+            }
 
         # 多模态融合
         fused_text = []
@@ -198,16 +212,13 @@ class MultiModalEngine:
 
     def _generate_cache_key(self, input_data: Dict) -> str:
         """生成缓存键"""
-        import hashlib
-        import json
-
         key_data = {
             "text": input_data.get("text", ""),
             "modality": input_data.get("modality", ["text"]),
             "model": settings.DEFAULT_MODEL
         }
-        key_str = json.dumps(key_data, sort_keys=True)
-        return hashlib.md5(key_str.encode()).hexdigest()
+        key_str = json.dumps(key_data, sort_keys=True, ensure_ascii=False)
+        return hashlib.sha256(key_str.encode()).hexdigest()
 
     def _aggregate_token_usage(self, results: Dict) -> Dict:
         """汇总token使用"""
@@ -221,8 +232,9 @@ class MultiModalEngine:
 
     def _log_metrics(self, response: Dict, context: Any):
         """记录监控指标"""
+        session_id = getattr(context, "session_id", "unknown") if context else "unknown"
         logger.info(
-            f"处理完成 - Session: {context.session_id}, "
+            f"处理完成 - Session: {session_id}, "
             f"Tokens: {response.get('token_usage', {})}, "
             f"Modalities: {response.get('modality_used', [])}"
         )

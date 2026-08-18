@@ -1,36 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="第一次，文件提交">
-      <change afterPath="$PROJECT_DIR$/modules/text_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/storage/cache_manager.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+    <list default="true" id="bfbac706-d22a-4dd8-b967-2e68d17e0703" name="Changes" comment="第2次，文件提交">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api/middleware/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/middleware/auth.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/middleware/rate_limiter.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/middleware/rate_limiter.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api/routes/chat.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/routes/chat.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/core/engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/engine.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/core/model_factory.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/model_factory.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/core/session_manager.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/session_manager.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/modules/audio_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/audio_module.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/modules/base_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/base_module.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/modules/file_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/file_module.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/modules/test_modul.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/text_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/text_module.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/modules/vision_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/vision_module.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/processors/input_processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processors/input_processor.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/processors/output_processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/processors/output_processor.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/services/chat_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/services/chat_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stroage/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stroage/cache_maager.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/stroage/conversation_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/conversation_store.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stroage/vector_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/storage/vector_store.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/decorators.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/decorators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/utils/validators.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/validators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,22 +33,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "jy29ft9grp-ctrl-hsw"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jy29ft9grp-ctrl-hsw&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/jy29ft9grp-ctrl-hsw/MyAI.git",
-    "accountId": "4c6693d8-12f4-4f22-8911-d15efdb249b6"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jy29ft9grp-ctrl-hsw/MyAI.git&quot;,
+    &quot;accountId&quot;: &quot;4c6693d8-12f4-4f22-8911-d15efdb249b6&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3I4IAH3pZfaiKqkBzDLyAvWwNd6" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -72,6 +57,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.app.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -79,6 +65,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
     "last_opened_file_path": "D:/MyAI_SW/utils",
+    "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
@@ -90,6 +77,37 @@
       <recent name="D:\MyAI_SW\stroage" />
       <recent name="D:\MyAI_SW\processors" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="MyAI_SW" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.app" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -130,7 +148,15 @@
       <option name="project" value="LOCAL" />
       <updated>1787019000629</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="第2次，文件提交">
+      <option name="closed" value="true" />
+      <created>1787024501201</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1787024501201</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -139,6 +165,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test1" />
     <MESSAGE value="第一次，文件提交" />
-    <option name="LAST_COMMIT_MESSAGE" value="第一次，文件提交" />
+    <MESSAGE value="第2次，文件提交" />
+    <option name="LAST_COMMIT_MESSAGE" value="第2次，文件提交" />
   </component>
 </project>

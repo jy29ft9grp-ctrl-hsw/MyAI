@@ -82,7 +82,15 @@ class SessionManager:
         return session_id
 
     def get_session(self, session_id: str) -> Optional[SessionContext]:
-        """获取会话"""
+        """获取会话（同步版本，仅从本地缓存获取）"""
+        context = self._local_cache.get(session_id)
+        if context and context.is_active:
+            context.last_active = datetime.now()
+            return context
+        return None
+
+    async def get_session_async(self, session_id: str) -> Optional[SessionContext]:
+        """获取会话（异步版本，若本地未命中则从 Redis 恢复）"""
         # 先从本地缓存获取
         context = self._local_cache.get(session_id)
         if context and context.is_active:
@@ -91,7 +99,7 @@ class SessionManager:
 
         # 如果启用Redis，从Redis恢复
         if self.redis_client:
-            context = self._load_from_redis(session_id)
+            context = await self._load_from_redis(session_id)
             if context:
                 self._local_cache[session_id] = context
                 return context
@@ -134,31 +142,34 @@ class SessionManager:
             logger.info(f"清理了 {len(expired)} 个过期会话")
 
     async def _store_to_redis(self, context: SessionContext):
-        """存储到Redis"""
+        """存储到Redis（单次 JSON 编码）"""
         key = f"session:{context.session_id}"
         data = {
             "session_id": context.session_id,
             "user_id": context.user_id,
             "created_at": context.created_at.isoformat(),
             "last_active": context.last_active.isoformat(),
-            "conversation_history": json.dumps(context.conversation_history),
-            "metadata": json.dumps(context.metadata),
-            "token_usage": json.dumps(context.token_usage),
+            "conversation_history": context.conversation_history,
+            "metadata": context.metadata,
+            "token_usage": context.token_usage,
             "is_active": context.is_active
         }
         await self.redis_client.setex(
             key,
             int(self._max_inactive_time.total_seconds()),
-            json.dumps(data)
+            json.dumps(data, ensure_ascii=False)
         )
 
-    def _load_from_redis(self, session_id: str) -> Optional[SessionContext]:
-        """从Redis加载"""
+    async def _load_from_redis(self, session_id: str) -> Optional[SessionContext]:
+        """从Redis加载（async）"""
         if not self.redis_client:
             return None
 
         key = f"session:{session_id}"
+        # 兼容同步/异步 redis 客户端
         data = self.redis_client.get(key)
+        if asyncio.iscoroutine(data):
+            data = await data
         if not data:
             return None
 
@@ -168,9 +179,9 @@ class SessionManager:
             user_id=data["user_id"],
             created_at=datetime.fromisoformat(data["created_at"]),
             last_active=datetime.fromisoformat(data["last_active"]),
-            conversation_history=json.loads(data["conversation_history"]),
-            metadata=json.loads(data["metadata"]),
-            token_usage=json.loads(data["token_usage"]),
+            conversation_history=data["conversation_history"],
+            metadata=data["metadata"],
+            token_usage=data["token_usage"],
             is_active=data["is_active"]
         )
         return context

@@ -4,7 +4,6 @@ from abc import ABC, abstractmethod
 from enum import Enum
 import openai
 from anthropic import Anthropic
-import aiohttp
 import asyncio
 
 from config.settings import settings
@@ -38,10 +37,14 @@ class OpenAIModel(BaseModel):
     def __init__(self, model_name: str, model_type: ModelType):
         self.model_name = model_name
         self.model_type = model_type
-        self.client = openai.AsyncOpenAI(
-            api_key=settings.OPENAI_API_KEY,
-            timeout=60.0
-        )
+        client_kwargs = {
+            "api_key": settings.OPENAI_API_KEY,
+            "timeout": 60.0,
+        }
+        # 兼容 DeepSeek 等代理：仅在配置了 base_url 时传入
+        if settings.OPENAI_BASE_URL:
+            client_kwargs["base_url"] = settings.OPENAI_BASE_URL
+        self.client = openai.AsyncOpenAI(**client_kwargs)
 
     async def generate(self, **kwargs) -> Dict:
         """生成响应"""
@@ -95,6 +98,7 @@ class LocalModel(BaseModel):
 
     async def generate(self, **kwargs) -> Dict:
         """调用本地模型"""
+        import aiohttp
         async with aiohttp.ClientSession() as session:
             # 构造请求
             payload = {
